@@ -1,0 +1,107 @@
+/* ----------------------------------Footer Styling-------------------------------------------------------- */
+
+.footer {
+  background-color: white;
+}
+
+.footer .bottom-logo {
+  display: block;
+  padding-left: 40px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+.footer-info {
+  color: rgb(0, 0, 0);
+  padding: 0px;
+  text-align: left;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: small;
+}
+
+.footer-bottom {
+  border-top-style: groove;
+  border-top-color: rgba(128, 128, 128, 0.1);
+}
+
+.footer-navbar-nav .nav-link {
+  text-decoration: none;
+  padding-bottom: 10px;
+  font-size: medium;
+  font-weight: 500;
+  position: relative;
+}
+
+.footer-navbar-nav .nav-link:hover {
+  color: #007bff;
+  transition: all 0.1s linear;
+  font-size: large;
+  font-weight: 600;
+}
+
+.social-icon-facebook:hover {
+  filter: invert(20%) sepia(100%) saturate(5000%) hue-rotate(200deg) brightness(90%) contrast(100%);
+  transition: all 0.1s linear;
+}
+
+.social-icon-linkedin:hover {
+  filter: invert(33%) sepia(100%) saturate(749%) hue-rotate(175deg) brightness(92%) contrast(101%);
+  transition: all 0.1s linear;
+}
+
+.social-icon-twitter:hover {
+  filter: invert(21%) sepia(96%) saturate(7483%) hue-rotate(358deg) brightness(97%) contrast(107%);
+  transition: all 0.1s linear;
+}
+
+.social-icon-youtube:hover {
+  filter: invert(21%) sepia(96%) saturate(7483%) hue-rotate(358deg) brightness(97%) contrast(107%);
+  transition: all 0.1s linear;
+}
+
+.footer-contact a:hover {
+  color: #000000;
+}
+
+.footer-contact a {
+  text-decoration: none;
+  font-size: large;
+  color: rgb(0, 0, 0);
+}
+
+.footer-contact {
+  background: linear-gradient(to bottom, white, #b6b6b6);
+  padding: 10px;
+  border-radius: 5px;
+  color: rgb(0, 0, 0);
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+/* Corrected and Consolidated footer-bottom a styles */
+.footer-bottom a {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+  font-size: small; /* added from the original */
+}
+
+.footer-bottom a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: black;
+  bottom: -2px;
+  left: 0;
+  transition: width 0.5s ease;
+}
+
+.footer-bottom a:hover {
+  color: #000356; /* Changed to original color */
+}
+
+.footer-bottom a:hover::after {
+  width: 100%;
+}

@@ -1,0 +1,61 @@
+/*-----------------------------------Welcome Page-----------------------------------*/
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('fonts/Ubuntu/Ubuntu-Regular.ttf') format('truetype'),
+       url('fonts/Ubuntu/Ubuntu-Light.ttf') format('truetype');
+}
+
+
+.welcome-container .welcome-text .title {
+  font-family: 'Ubuntu', sans-serif !important;
+  color: #010640;
+  font-weight: medium;
+}
+
+.welcome-container .welcome-text {
+  font-family: 'Ubuntu', sans-serif !important;
+  color: #010640;
+  font-style: normal;
+}
+
+.slideshow {
+  box-shadow: 6px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-inner {
+  overflow: hidden;
+  border-start-start-radius: 2.0rem; 
+  border-end-start-radius: 2.0rem;  
+  
+}
+
+.carousel-item {
+  border-start-start-radius: 2.0rem; 
+  border-end-start-radius: 2.0rem;  
+}
+
+.carousel-item img {
+  border-start-start-radius: 2.0rem; 
+  border-end-start-radius: 2.0rem;  
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+  padding-right: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0048b5af;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0048b5;
+}
+
